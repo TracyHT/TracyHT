@@ -4,16 +4,16 @@
 
 [Portfolio](https://tracy-design.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/htthuy/) · [Email](mailto:hthuy03.work@gmail.com)
 
-I'm a product designer in Ho Chi Minh City with a tech background and 3+ years in AI tools, SaaS, and digital products. I like finding out how a thing works, then making it simpler to use.
+I'm a product designer based in Ho Chi Minh City with 3+ years of experience building AI tools, SaaS, and digital products. With a background in tech, I'm naturally curious about how things work and how to make them easier to use.
 
-I started in network engineering. Then I helped a senior with a UI design task, and they became my first mentor in UI/UX. Freelance design work for clients in Europe started my career.
+My journey into design started in network engineering. A UI design task I helped a senior with sparked my interest in UX, and eventually led me to my first mentor. Freelance projects with clients across Europe gave me the opportunity to turn that interest into a career.
 
-Today I use both sides. I run the interviews and read the data myself, get the flow right before I polish the screens, and prototype in code so people can try it early.
+Today, I bring both perspectives into my work. I enjoy getting close to the problem through user interviews and data, shaping the product logic before refining the interface, and prototyping in code to bring ideas to life early. I care about making products not just intuitive to use, but thoughtful in how they work.
 
 ### What I code in
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/TracyHT/TracyHT@main/Assets/languages.svg" width="480" alt="Bar chart of the languages in my repos, updated automatically">
+  <img src="https://cdn.jsdelivr.net/gh/TracyHT/TracyHT@main/Assets/languages.svg?v=2" width="480" alt="Bar chart of the languages in my repos, updated automatically">
 </p>
 
 ### Tools I work with
