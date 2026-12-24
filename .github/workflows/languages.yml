@@ -1,0 +1,39 @@
+name: Update language chart
+
+on:
+  schedule:
+    - cron: "17 20 * * *" # 3:17 a.m. in Ho Chi Minh City
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/scripts/languages.mjs", ".github/workflows/languages.yml"]
+
+permissions:
+  contents: write
+
+concurrency: language-chart
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Draw the chart
+        run: node .github/scripts/languages.mjs
+        env:
+          # Public repos work without a secret. Add STATS_TOKEN to count private repos too.
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          WITH_PRIVATE: ${{ secrets.STATS_TOKEN != '' }}
+
+      - name: Save it
+        run: |
+          git add Assets/languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update language chart"
+          git pull --rebase
+          git push
+          # Ask the image host for the new version now
+          curl -fsS "https://purge.jsdelivr.net/gh/TracyHT/TracyHT@main/Assets/languages.svg" > /dev/null || true
