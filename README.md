@@ -2,14 +2,18 @@
   <a href="https://tracy-design.vercel.app/"><img src="https://cdn.jsdelivr.net/gh/TracyHT/TracyHT@main/Assets/banner.svg" width="100%" alt="A blue seal waves and says: Hi, I’m Tracy! Thuy Huynh Thanh, product designer. I design insight-led products and connected experiences."></a>
 </p>
 
+[Portfolio](https://tracy-design.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/htthuy/) · [Email](mailto:hthuy03.work@gmail.com)
+
 I'm a product designer in Ho Chi Minh City with a tech background and 3+ years in AI tools, SaaS, and digital products. I like finding out how a thing works, then making it simpler to use.
 
-I'm open to new roles.
+I started in network engineering. Then I helped a senior with a UI design task, and they became my first mentor in UI/UX. Freelance design work for clients in Europe started my career.
+
+Today I use both sides. I run the interviews and read the data myself, get the flow right before I polish the screens, and prototype in code so people can try it early.
 
 ### What I code in
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/TracyHT/TracyHT@main/Assets/languages.svg" width="100%" alt="Bar chart of the languages in my repos, updated automatically">
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/TracyHT/TracyHT@main/Assets/languages.svg" width="480" alt="Bar chart of the languages in my repos, updated automatically">
 </p>
 
 ### Tools I work with
@@ -24,7 +28,3 @@ I'm open to new roles.
 ![PostHog](https://img.shields.io/badge/PostHog-eef4fc?style=flat&logo=posthog&logoColor=0664d6)
 ![Mixpanel](https://img.shields.io/badge/Mixpanel-eef4fc?style=flat&logo=mixpanel&logoColor=0664d6)
 ![Metabase](https://img.shields.io/badge/Metabase-eef4fc?style=flat&logo=metabase&logoColor=0664d6)
-
-### Say hi
-
-[Portfolio](https://tracy-design.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/htthuy/) · [Email](mailto:hthuy03.work@gmail.com)
