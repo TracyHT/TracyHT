@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="t" data-drawn="2026-12-24T09:29:50.118Z">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" role="img" aria-labelledby="t" data-drawn="2026-12-24T09:39:00.915Z">
 <title id="t">Languages in my repos</title>
 <desc>TypeScript 60.5%, CSS 13.1%, Dart 10.3%, JavaScript 5.4%, Java 3.3%, Other 7.4%</desc>
 <style>
-text{font:400 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#52607a}
-.title{font-size:21px;font-weight:600;fill:#0b1b33}.name{font-weight:600;fill:#0b1b33}.date{font-size:15px}
-.fill{transform-origin:36px 0;animation:grow 1s cubic-bezier(.2,.8,.2,1) backwards}
+text{font:400 14px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#52607a}
+.title{font-size:16px;font-weight:600;fill:#0b1b33}.name{font-weight:600;fill:#0b1b33}.date{font-size:12px}
+.fill{transform-origin:24px 0;animation:grow 1s cubic-bezier(.2,.8,.2,1) backwards}
 @keyframes grow{from{transform:scaleX(0)}}
 @media (prefers-reduced-motion:reduce){.fill{animation:none}}
 </style>
-<clipPath id="bar"><rect x="36" y="78" width="646" height="18" rx="9"/></clipPath>
-<rect width="720" height="220" rx="17" fill="#eef4fc"/>
-<text class="title" x="36" y="49">Languages in my repos</text>
-<text class="date" x="684" y="49" text-anchor="end">Updated Dec 24, 2026</text>
+<clipPath id="bar"><rect x="24" y="58" width="430" height="12" rx="6"/></clipPath>
+<rect x=".5" y=".5" width="479" height="187" rx="12" fill="#fff" stroke="#d8dee6"/>
+<text class="title" x="24" y="36">Languages in my repos</text>
+<text class="date" x="456" y="36" text-anchor="end">Updated Dec 24, 2026</text>
 <g clip-path="url(#bar)"><g class="fill">
-<rect x="36.00" y="78" width="390.19" height="18" fill="#0664d6"/>
-<rect x="428.19" y="78" width="82.59" height="18" fill="#bba4ff"/>
-<rect x="512.78" y="78" width="65.01" height="18" fill="#0b2a55"/>
-<rect x="579.79" y="78" width="32.96" height="18" fill="#ff9a3d"/>
-<rect x="614.75" y="78" width="19.25" height="18" fill="#ff7db0"/>
-<rect x="636.00" y="78" width="46.00" height="18" fill="#98a3b5"/>
+<rect x="24.00" y="58" width="259.46" height="12" fill="#0664d6"/>
+<rect x="285.46" y="58" width="54.39" height="12" fill="#bba4ff"/>
+<rect x="341.85" y="58" width="42.67" height="12" fill="#8ccf1f"/>
+<rect x="386.53" y="58" width="21.31" height="12" fill="#ff9a3d"/>
+<rect x="409.83" y="58" width="12.17" height="12" fill="#ff7db0"/>
+<rect x="424.00" y="58" width="30.00" height="12" fill="#98a3b5"/>
 </g></g>
-<circle cx="42" cy="140" r="6" fill="#0664d6"/><text x="56" y="146"><tspan class="name">TypeScript</tspan> <tspan>60.5%</tspan></text>
-<circle cx="318" cy="140" r="6" fill="#bba4ff"/><text x="332" y="146"><tspan class="name">CSS</tspan> <tspan>13.1%</tspan></text>
-<circle cx="497" cy="140" r="6" fill="#0b2a55"/><text x="511" y="146"><tspan class="name">Dart</tspan> <tspan>10.3%</tspan></text>
-<circle cx="42" cy="176" r="6" fill="#ff9a3d"/><text x="56" y="182"><tspan class="name">JavaScript</tspan> <tspan>5.4%</tspan></text>
-<circle cx="318" cy="176" r="6" fill="#ff7db0"/><text x="332" y="182"><tspan class="name">Java</tspan> <tspan>3.3%</tspan></text>
-<circle cx="497" cy="176" r="6" fill="#98a3b5"/><text x="511" y="182"><tspan class="name">Other</tspan> <tspan>7.4%</tspan></text>
+<circle cx="29" cy="101" r="5" fill="#0664d6"/><text x="42" y="106"><tspan class="name">TypeScript</tspan> <tspan>60.5%</tspan></text>
+<circle cx="245" cy="101" r="5" fill="#bba4ff"/><text x="258" y="106"><tspan class="name">CSS</tspan> <tspan>13.1%</tspan></text>
+<circle cx="29" cy="129" r="5" fill="#8ccf1f"/><text x="42" y="134"><tspan class="name">Dart</tspan> <tspan>10.3%</tspan></text>
+<circle cx="245" cy="129" r="5" fill="#ff9a3d"/><text x="258" y="134"><tspan class="name">JavaScript</tspan> <tspan>5.4%</tspan></text>
+<circle cx="29" cy="157" r="5" fill="#ff7db0"/><text x="42" y="162"><tspan class="name">Java</tspan> <tspan>3.3%</tspan></text>
+<circle cx="245" cy="157" r="5" fill="#98a3b5"/><text x="258" y="162"><tspan class="name">Other</tspan> <tspan>7.4%</tspan></text>
 </svg>
