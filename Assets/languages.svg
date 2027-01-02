@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" role="img" aria-labelledby="t" data-drawn="2027-01-01T01:27:37.446Z">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" role="img" aria-labelledby="t" data-drawn="2027-01-02T01:16:05.195Z">
 <title id="t">Languages in my repos</title>
-<desc>TypeScript 60.1%, CSS 12.9%, Dart 10.2%, JavaScript 5.3%, Java 3.2%, Other 8.3%</desc>
+<desc>TypeScript 60.0%, CSS 12.9%, Dart 10.2%, JavaScript 5.3%, Java 3.2%, Other 8.4%</desc>
 <style>
 text{font:400 14px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#52607a}
 .title{font-size:16px;font-weight:600;fill:#0b1b33}.name{font-weight:600;fill:#0b1b33}.date{font-size:12px}
@@ -11,19 +11,19 @@ text{font:400 14px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,s
 <clipPath id="bar"><rect x="24" y="58" width="430" height="12" rx="6"/></clipPath>
 <rect x=".5" y=".5" width="479" height="187" rx="12" fill="#fff" stroke="#d8dee6"/>
 <text class="title" x="24" y="36">Languages in my repos</text>
-<text class="date" x="456" y="36" text-anchor="end">Updated Jan 1, 2027</text>
+<text class="date" x="456" y="36" text-anchor="end">Updated Jan 2, 2027</text>
 <g clip-path="url(#bar)"><g class="fill">
-<rect x="24.00" y="58" width="257.50" height="12" fill="#0664d6"/>
-<rect x="283.50" y="58" width="53.69" height="12" fill="#bba4ff"/>
-<rect x="339.19" y="58" width="42.03" height="12" fill="#8ccf1f"/>
-<rect x="383.22" y="58" width="21.04" height="12" fill="#ff9a3d"/>
-<rect x="406.27" y="58" width="11.96" height="12" fill="#ff7db0"/>
-<rect x="420.23" y="58" width="33.77" height="12" fill="#98a3b5"/>
+<rect x="24.00" y="58" width="257.21" height="12" fill="#0664d6"/>
+<rect x="283.21" y="58" width="53.63" height="12" fill="#bba4ff"/>
+<rect x="338.84" y="58" width="41.97" height="12" fill="#8ccf1f"/>
+<rect x="382.81" y="58" width="21.01" height="12" fill="#ff9a3d"/>
+<rect x="405.82" y="58" width="11.95" height="12" fill="#ff7db0"/>
+<rect x="419.76" y="58" width="34.24" height="12" fill="#98a3b5"/>
 </g></g>
-<circle cx="29" cy="101" r="5" fill="#0664d6"/><text x="42" y="106"><tspan class="name">TypeScript</tspan> <tspan>60.1%</tspan></text>
+<circle cx="29" cy="101" r="5" fill="#0664d6"/><text x="42" y="106"><tspan class="name">TypeScript</tspan> <tspan>60.0%</tspan></text>
 <circle cx="245" cy="101" r="5" fill="#bba4ff"/><text x="258" y="106"><tspan class="name">CSS</tspan> <tspan>12.9%</tspan></text>
 <circle cx="29" cy="129" r="5" fill="#8ccf1f"/><text x="42" y="134"><tspan class="name">Dart</tspan> <tspan>10.2%</tspan></text>
 <circle cx="245" cy="129" r="5" fill="#ff9a3d"/><text x="258" y="134"><tspan class="name">JavaScript</tspan> <tspan>5.3%</tspan></text>
 <circle cx="29" cy="157" r="5" fill="#ff7db0"/><text x="42" y="162"><tspan class="name">Java</tspan> <tspan>3.2%</tspan></text>
-<circle cx="245" cy="157" r="5" fill="#98a3b5"/><text x="258" y="162"><tspan class="name">Other</tspan> <tspan>8.3%</tspan></text>
+<circle cx="245" cy="157" r="5" fill="#98a3b5"/><text x="258" y="162"><tspan class="name">Other</tspan> <tspan>8.4%</tspan></text>
 </svg>
